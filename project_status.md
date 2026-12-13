@@ -1,6 +1,6 @@
 # Project Status Dashboard
 
-Last updated: 2026-12-12 06:08:00.802352 (UTC)
+Last updated: 2026-12-13 06:08:01.164077 (UTC)
 
 This dashboard tracks 24 EpiForeSITE projects with GitHub repositories.
 
@@ -10,7 +10,7 @@ This dashboard tracks 24 EpiForeSITE projects with GitHub repositories.
 | 🟡 Slow (commit in the last year) | 2 |
 | ⚪ Dormant (no commit in over a year) | 10 |
 | 📦 Published on CRAN | 8 |
-| Open issues / open PRs | 198 / 32 |
+| Open issues / open PRs | 197 / 32 |
 
 Projects are sorted by most recent commit.
 
